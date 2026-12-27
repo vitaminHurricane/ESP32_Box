@@ -374,7 +374,7 @@ void UART_Setmode(uint8_t index)
 
 void UART_Monitor(void)
 {
-    bool first_in = true;
+    static bool first_in = true;
     if(xSemaphoreTake(lv_mutex, pdMS_TO_TICKS(10)) != pdTRUE)
     {
         return;

@@ -971,7 +971,7 @@ void Menu_Home_Init(void)
     lv_obj_set_width(music_title_label, 70);
     lv_label_set_long_mode(music_title_label, LV_LABEL_LONG_SCROLL_CIRCULAR);
     lv_label_set_text(music_title_label, "Unknown");
-    lv_obj_set_pos(music_title_label, -200, 60);
+    lv_obj_set_pos(music_title_label, -200, 55);
     lv_obj_set_style_text_color(music_title_label, lv_color_black(), 0);
     lv_obj_set_style_text_font(music_title_label, &font_cjk12, 0); 
 
